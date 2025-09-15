@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        body{
+            font-family: sans-serif;
+            background-color: white;
+            margin: 0;
+        }
+        .logo{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(56, 37, 37);
+            color: rgb(255, 255, 172);
+            font-family:Arial, Helvetica, sans-serif;
+            width: 100%;
+        }
+        .container{
+            background-color: antiquewhite;
+            width: 45%;
+            min-height: 20px;
+            padding: 10px;
+            margin-top: 20px;
+            margin-inline-start: 30px;
+            border-radius: 10px;
+        }
+        .item1{
+            display: flex;
+            justify-content: space-between;
+            margin: 10px 0px;
+            text-align:left;
+            align-content: first baseline;
+        }
+          hr{
+            height: 2,5px;
+            border-left:rgb(99, 81, 59);
+            border-top:rgb(99, 81, 59);
+            background-color:rgb(99, 81, 59);
+        }
+        .name{
+           background:antiquewhite;
+           padding: 10px;
+           border-radius: 8px;
+           width: 47%;
+           margin-top: -24%;
+           margin-left: 50%;
+           height: 120px;
+        }
+        .payment{
+            background: antiquewhite;
+            padding: 10px;
+            width: 47%;
+            border-radius: 8px;
+            margin-top: 2%;
+            margin-left: 50%;
+            height: 160px;
+        }
+        .detail{
+            margin-right: 70%;
+        }
+        .deto{
+            margin-right: 59%;
+        }
+        table{
+            margin-left:300px;
+            margin-top:50px;
+            margin-bottom:5px;
+            line-height: 40px;
+            width: 80%;
+        }
+        .order{
+            background-color: rgb(238, 209, 167);
+            width: 100%;
+            padding: 1px;
+            border-radius: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        input{
+            color: antiquewhite;
+        }
+    </style>
+        <div class="logo">
+          <img src="coffee_masters_logo.png" width="25px" alt="logo">
+          <h2>Coffee Masters</h2>
+        </div>
+        <div class="container">
+        <p>ITEMS</p>
+         <div class="item1"> 
+            <h5>1x</h5>
+            <div class="detail"><p><b>Cappucino</b><br>Light Foam</p></div>
+            <h4>$6.00</h4>
+        </div>
+        <hr>
+        <div class="item1">
+            <h5>1x</h5>
+            <div class="deto"><p><b>Cappucino</b><br>Almond Milk<br>Double Espresso Shot</p></div>
+            <h4>$7.90</h4>
+        </div>
+        <hr>
+        <div class="item1">
+            <h5>1x</h5>
+            <div class="detail"><p><b>Croissant</b><br>Butter</p></div>
+            <h4>$5.37</h4>
+        </div>
+        </div>
+        <div class="name">
+            <fieldset style="border-radius: 10px;">
+            <legend>Name for order</legend>
+            <input type="text" id="name" placeholder="">
+            </fieldset>
+        </div>
+        <div class="payment">
+            <p>PAYMENT</p>
+            <fieldset style="border-radius: 10px;">
+                <legend>Card number</legend>
+                <input type="text" id="name" placeholder="">
+            </fieldset>
+            <fieldset style="border-radius: 10px;">
+                <legend>CCV number</legend>
+                <input type="text" id="name" placeholder="">
+            </fieldset>
+        </div>
+            <table>
+            <tr>
+                <td>Subtotal:</td>
+                <td>$19.27</td>
+            </tr>
+            <tr>
+                <td>Tax:</td>
+                <td>$0.96</td>
+            </tr>
+            <tr>
+                <td><b>Total:</b></td>
+                <td><b></b>$20.23</td>
+            </tr>
+        </table>
+    </div>
+    <div class="order">
+    <p>Place order</p>
+    </div>
+</body>
+frontent mentor
+</html>
